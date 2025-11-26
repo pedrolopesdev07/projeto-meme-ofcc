@@ -1,0 +1,11 @@
+{
+  "final_accuracy": 0.699999988079071,
+  "final_precision": 0.2916666567325592,
+  "final_recall": 0.18421052396297455,
+  "training_samples": 640,
+  "test_samples": 160,
+  "class_distribution": {
+    "autentico": 608,
+    "enganoso": 192
+  }
+}
